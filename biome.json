@@ -1,0 +1,27 @@
+{
+  "$schema": "https://biomejs.dev/schemas/1.9.4/schema.json",
+  "extends": ["ultracite"],
+  "files": {
+    "ignore": [
+      "cloudflare-env.d.ts",
+      "node_modules",
+      "bun.lockb",
+      ".open-next",
+      ".next"
+    ]
+  },
+  "linter": {
+    "rules": {
+      "suspicious": {
+        "noConsoleLog": "off",
+        "noConsole": "off"
+      },
+      "style": {
+        "noUnusedTemplateLiteral": "off"
+      }
+    }
+  },
+  "formatter": {
+    "ignore": ["wrangler.jsonc"]
+  }
+}

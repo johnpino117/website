@@ -1,0 +1,24 @@
+{
+  "main": ".open-next/worker.js",
+  "name": "pooja-kalita-ai-launchpad-website",
+  "compatibility_date": "2025-05-01",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "legacy_env": true,
+  "env": {
+    "preview": {
+      "name": "ai-launchpad-website-template-preview"
+    }
+  },
+  "routes": [
+    {
+      "pattern": "growthscript.io",
+      "custom_domain": true
+    }
+  ]
+}
